@@ -1252,36 +1252,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -1376,12 +1346,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -1419,26 +1385,6 @@
           <source media="(max-width: 768px)" srcset="NSF%20-%202026/Mobile%20KV.png">
           <img src="NSF%20-%202026/Desktop%20KV.png" class="desktop-kv" alt="Naija Shopping Festival 2026" style="width: 100%; border-radius: 12px; height: auto;">
         </picture>
-      </div>
-
-      <!-- Festival perks -->
-      <div class="nsf-perks">
-        <div class="nsf-perk">
-          <span class="nsf-perk__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></span>
-          <span><span class="nsf-perk__title">Free Delivery Deals</span><span class="nsf-perk__desc">On selected festival items</span></span>
-        </div>
-        <div class="nsf-perk">
-          <span class="nsf-perk__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-          <span><span class="nsf-perk__title">Daily Flash Sales</span><span class="nsf-perk__desc">New drops every day</span></span>
-        </div>
-        <div class="nsf-perk">
-          <span class="nsf-perk__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1z"/></svg></span>
-          <span><span class="nsf-perk__title">Hampers &amp; Gifts</span><span class="nsf-perk__desc">Ready-made for everyone on your list</span></span>
-        </div>
-        <div class="nsf-perk">
-          <span class="nsf-perk__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
-          <span><span class="nsf-perk__title">Pay Your Way</span><span class="nsf-perk__desc">KongaPay, cards or pay on delivery</span></span>
-        </div>
       </div>
 
       <!-- Bento Grid: SHOP THE FESTIVAL (categories) -->
@@ -3056,36 +3002,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -3180,12 +3096,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -4614,36 +4526,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -4738,12 +4620,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -6154,36 +6032,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -6278,12 +6126,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -7713,36 +7557,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -7837,12 +7651,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -9273,36 +9083,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -9397,12 +9177,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -10813,36 +10589,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -10937,12 +10683,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
@@ -12353,36 +12095,6 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Perks strip */
-      .nsf-perks {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        margin: 12px 0;
-      }
-      .nsf-perk {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        background: #ffffff;
-        border: 1px solid #eeeeee;
-        border-radius: 12px;
-        padding: 14px 16px;
-        border-left: 4px solid var(--nsf-gold);
-      }
-      .nsf-perk__icon {
-        flex: 0 0 40px;
-        height: 40px;
-        border-radius: 50%;
-        background: #fdf2f7;
-        color: var(--nsf-pink);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-      }
-      .nsf-perk__title { display: block; font-size: 0.88rem; font-weight: 600; color: #222; line-height: 1.3; }
-      .nsf-perk__desc { display: block; font-size: 0.74rem; font-weight: 400; color: #666; line-height: 1.35; }
-
       /* Gift finder — bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
@@ -12477,12 +12189,8 @@
 
       @media (max-width: 1200px) {
         .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
-        .nsf-perks { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
-        .nsf-perks { grid-template-columns: 1fr 1fr; gap: 8px; }
-        .nsf-perk { padding: 10px; gap: 8px; }
-        .nsf-perk__icon { flex-basis: 32px; height: 32px; }
         .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
         .gf-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 12px; }
         .gf-large { grid-row: span 1; }
