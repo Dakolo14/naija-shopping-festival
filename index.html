@@ -1297,24 +1297,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -3069,24 +3069,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -4615,24 +4615,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -6143,24 +6143,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -7690,24 +7690,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -9238,24 +9238,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -10766,24 +10766,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
@@ -12294,24 +12294,24 @@
         clip-path: inset(4.5% round 11px);
         scale: 1.099;
       }
-      /* "100K & above" tile: animated candy-cane border with twinkling glow */
+      /* "100K & above" tile: thin festive gradient border that slowly travels around the tile */
+      @property --nsf-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
       .gf-budget.gf-wide {
-        padding: 6px;
-        background: repeating-linear-gradient(-45deg,
-          #d7141a 0 12px, #ffffff 12px 20px, #0f7a4b 20px 32px, #ffffff 32px 40px);
-        background-size: 113.14px 113.14px;
-        animation: nsf-candy-march 1.6s linear infinite, nsf-glow 2.4s ease-in-out infinite;
+        padding: 3px;
+        background: conic-gradient(from var(--nsf-angle),
+          #d7141a, #f7b928, #0f7a4b, #f7b928, #d7141a);
+        animation: nsf-spin 4s linear infinite;
       }
       .gf-budget.gf-wide img {
         background: #ffffff;
-        border-radius: 8px;
+        border-radius: 10px;
       }
-      @keyframes nsf-candy-march {
-        to { background-position: 113.14px 0; }
-      }
-      @keyframes nsf-glow {
-        0%, 100% { box-shadow: 0 0 0 0 rgba(247, 185, 40, 0); }
-        50% { box-shadow: 0 0 14px 2px rgba(247, 185, 40, 0.55); }
+      @keyframes nsf-spin {
+        to { --nsf-angle: 360deg; }
       }
       @media (prefers-reduced-motion: reduce) {
         .gf-budget.gf-wide { animation: none; }
