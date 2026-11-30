@@ -1321,6 +1321,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -1360,6 +1382,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -1485,30 +1509,30 @@
             <div class="gift-finder__block">
               <h3 class="gift-finder__heading">Who are you shopping for?</h3>
               <p class="gift-finder__sub">Pick a person and we&#39;ll show you gifts they&#39;ll actually love.</p>
-              <div class="gf-bento">
+              <div class="gf-bento gf-bento--people">
                 <a href="https://www.konga.com/search?q=NSF2026GiftsForHer&amp;m_r=true" class="gf-tile gf-large ">
                   <img src="NSF%20-%202026/For%20Her.png" alt="For Her" />
-                  <span class="gf-cap"><b>For Her</b><small>Perfumes, bags, jewellery, beauty sets</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For Her</b><small>Perfumes, bags, jewellery, beauty sets</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026GiftsForHim&amp;m_r=true" class="gf-tile gf-wide ">
                   <img src="NSF%20-%202026/for%20him.png" alt="For Him" />
-                  <span class="gf-cap"><b>For Him</b><small>Watches, gadgets, grooming, sneakers</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For Him</b><small>Watches, gadgets, grooming, sneakers</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026GiftsForKids&amp;m_r=true" class="gf-tile gf-square ">
                   <img src="NSF%20-%202026/for%20the%20kids.png" alt="For the Kids" />
-                  <span class="gf-cap"><b>For the Kids</b><small>Toys, games, bikes</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For the Kids</b><small>Toys, games, bikes</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026GiftsForParents&amp;m_r=true" class="gf-tile gf-square ">
                   <img src="NSF%20-%202026/for%20Mum%20%26%20Dad.png" alt="For Mum &amp; Dad" />
-                  <span class="gf-cap"><b>For Mum &amp; Dad</b><small>Wellness &amp; comfort</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For Mum &amp; Dad</b><small>Wellness &amp; comfort</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026CorporateGifts&amp;m_r=true" class="gf-tile gf-wide ">
                   <img src="NSF%20-%202026/for%20the%20office.png" alt="For the Office" />
-                  <span class="gf-cap"><b>For the Office</b><small>Corporate hampers &amp; branded gifts</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For the Office</b><small>Corporate hampers &amp; branded gifts</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026GiftsForHome&amp;m_r=true" class="gf-tile gf-wide ">
                   <img src="NSF%20-%202026/for%20the%20home.png" alt="For the Home" />
-                  <span class="gf-cap"><b>For the Home</b><small>Decor, bedding, small appliances</small></span>
+                  <span class="gf-cap"><span class="gf-cap__text"><b>For the Home</b><small>Decor, bedding, small appliances</small></span><span class="gf-btn">Shop Now</span></span>
                 </a>
               </div>
             </div>
@@ -3096,6 +3120,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -3135,6 +3181,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -4624,6 +4672,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -4663,6 +4733,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -6134,6 +6206,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -6173,6 +6267,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -7663,6 +7759,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -7702,6 +7820,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -9193,6 +9313,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -9232,6 +9374,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -10703,6 +10847,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -10742,6 +10908,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
@@ -12213,6 +12381,28 @@
       .gf-large { grid-column: span 2; grid-row: span 2; aspect-ratio: 1 / 1; }
       .gf-wide { grid-column: span 2; }
       .gf-square { grid-column: span 1; aspect-ratio: 1 / 1; }
+      /* Recipient tiles: caption + Shop Now button */
+      .gf-tile img { object-position: center top; }
+      .gf-cap { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+      .gf-cap__text { min-width: 0; }
+      .gf-btn {
+        flex: 0 0 auto;
+        background: var(--nsf-pink);
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1;
+        padding: 8px 14px;
+        border-radius: 20px;
+        white-space: nowrap;
+        transition: background-color 0.2s ease;
+      }
+      .gf-tile:hover .gf-btn { background: #c3006a; }
+      .gf-square .gf-cap { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .gf-square .gf-cap small { display: none; }
+      @media (max-width: 1200px) {
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
 
       /* FAQ */
       .nsf-faq { margin-top: 20px; }
@@ -12252,6 +12442,8 @@
         .gf-wide, .gf-budget.gf-wide { aspect-ratio: 2 / 1; }
         .gf-cap { left: 6px; right: 6px; bottom: 6px; padding: 6px 8px; }
         .gf-cap small { display: none; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+        .gf-btn { font-size: 0.7rem; padding: 6px 11px; }
         .section-content-body { padding: 20px 14px; }
       }
 
