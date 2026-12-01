@@ -32,7 +32,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -782,7 +782,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -1225,7 +1225,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -1252,7 +1252,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -1360,7 +1360,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -1381,6 +1381,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -1472,9 +1497,9 @@
         </div>
       </section>
 
-      <!-- ═══════════════════════════════════════════
-           CHRISTMAS GIFT FINDER — by recipient & by budget
-      ═══════════════════════════════════════════ -->
+      <!-- &#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;
+           CHRISTMAS GIFT FINDER &#8212; by recipient & by budget
+      &#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552;&#9552; -->
       <section class="best-sellers-section section-reset" id="gift-finder">
         <div class="container">
           <div class="best-sellers-header" style="justify-content: center;">
@@ -1516,19 +1541,19 @@
               <p class="gift-finder__sub">Great gifts at every price point.</p>
               <div class="gf-bento">
                 <a href="https://www.konga.com/search?q=NSF2026Under10k&amp;m_r=true" class="gf-tile gf-square gf-budget">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/Under_10k.png" alt="Under ₦10,000" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/Under_10k.png" alt="Under &#8358;10,000" />
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026Under25k&amp;m_r=true" class="gf-tile gf-square gf-budget">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/10-25k.png" alt="₦10k &ndash; ₦25k" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/10-25k.png" alt="&#8358;10k &ndash; &#8358;25k" />
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026Under50k&amp;m_r=true" class="gf-tile gf-square gf-budget">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/25-50k.png" alt="₦25k &ndash; ₦50k" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/25-50k.png" alt="&#8358;25k &ndash; &#8358;50k" />
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026Under100k&amp;m_r=true" class="gf-tile gf-square gf-budget">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/50-100k.png" alt="₦50k &ndash; ₦100k" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/50-100k.png" alt="&#8358;50k &ndash; &#8358;100k" />
                 </a>
                 <a href="https://www.konga.com/search?q=NSF2026Above100k&amp;m_r=true" class="gf-tile gf-wide gf-budget">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/100k_above.png" alt="₦100,000 &amp; above" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto/landingPages/2026%20Marketing/NSF2026/100k_above.png" alt="&#8358;100,000 &amp; above" />
                 </a>
               </div>
             </div>
@@ -1559,8 +1584,8 @@
                 </a>
                 <a href="https://www.konga.com/product/samsung-samsung-55-mini-led-m70h-4k-samsung-vision-ai-smart-tv-2026-ua55m70hauxke-7022754" class="card-product-title">Samsung 55&quot; Mini Led M70h 4k Samsung Vision Ai Smart Tv (2026) Ua55m70hauxke</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦704,999</span></div>
-                  <div class="price-slashed-val">₦1,426,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;704,999</span></div>
+                  <div class="price-slashed-val">&#8358;1,426,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/samsung-samsung-55-mini-led-m70h-4k-samsung-vision-ai-smart-tv-2026-ua55m70hauxke-7022754" class="btn-add-cart">View Product</a>
@@ -1574,8 +1599,8 @@
                 </a>
                 <a href="https://www.konga.com/product/lg-15kg-top-load-twin-tub-manual-washing-machine-6747409" class="card-product-title">LG 15kg Top Load Twin Tub Manual Washing Machine</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦400,000</span></div>
-                  <div class="price-slashed-val">₦670,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;400,000</span></div>
+                  <div class="price-slashed-val">&#8358;670,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">LG Official Store</span></div>
                 <a href="https://www.konga.com/product/lg-15kg-top-load-twin-tub-manual-washing-machine-6747409" class="btn-add-cart">View Product</a>
@@ -1589,8 +1614,8 @@
                 </a>
                 <a href="https://www.konga.com/product/lg-243l-chest-freezer-silver-6999047" class="card-product-title">LG 243L Chest Freezer - Silver</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦330,000</span></div>
-                  <div class="price-slashed-val">₦400,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;330,000</span></div>
+                  <div class="price-slashed-val">&#8358;400,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">LG Official Store</span></div>
                 <a href="https://www.konga.com/product/lg-243l-chest-freezer-silver-6999047" class="btn-add-cart">View Product</a>
@@ -1604,8 +1629,8 @@
                 </a>
                 <a href="https://www.konga.com/product/samsung-samsung-1hp-air-conditioner-wall-mount-fast-cooling-aro9crhgawknaf-6745469" class="card-product-title">Samsung 1HP Air Conditioner Wall-mount Fast Cooling ARO9CRHGAWKNAF</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦398,825</span></div>
-                  <div class="price-slashed-val">₦550,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;398,825</span></div>
+                  <div class="price-slashed-val">&#8358;550,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/samsung-samsung-1hp-air-conditioner-wall-mount-fast-cooling-aro9crhgawknaf-6745469" class="btn-add-cart">View Product</a>
@@ -1619,8 +1644,8 @@
                 </a>
                 <a href="https://www.konga.com/product/itec-handle-start-2-5kva-itec-generator-znx-item-003065-4792548" class="card-product-title">Handle Start, 2.5kva ITEC Generator (ZNX-ITEM-003065)</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦264,000</span></div>
-                  <div class="price-slashed-val">₦665,450</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;264,000</span></div>
+                  <div class="price-slashed-val">&#8358;665,450</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga-ZX</span></div>
                 <a href="https://www.konga.com/product/itec-handle-start-2-5kva-itec-generator-znx-item-003065-4792548" class="btn-add-cart">View Product</a>
@@ -1634,8 +1659,8 @@
                 </a>
                 <a href="https://www.konga.com/product/golden-terra-soya-cooking-oil-5-liters-freebie-6534653" class="card-product-title">Golden Terra Soya Cooking Oil - 5 Liters + Freebie</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦17,900</span></div>
-                  <div class="price-slashed-val">₦20,500</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;17,900</span></div>
+                  <div class="price-slashed-val">&#8358;20,500</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Official TGI Group</span></div>
                 <a href="https://www.konga.com/product/golden-terra-soya-cooking-oil-5-liters-freebie-6534653" class="btn-add-cart">View Product</a>
@@ -1649,8 +1674,8 @@
                 </a>
                 <a href="https://www.konga.com/product/luna-aluminium-pressure-cooker-12l-7063892" class="card-product-title">Luna Aluminium Pressure Cooker 12l</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦44,022</span></div>
-                  <div class="price-slashed-val">₦79,412</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;44,022</span></div>
+                  <div class="price-slashed-val">&#8358;79,412</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">MAMAHOME OFFICIAL STORE</span></div>
                 <a href="https://www.konga.com/product/luna-aluminium-pressure-cooker-12l-7063892" class="btn-add-cart">View Product</a>
@@ -1660,12 +1685,12 @@
                   <span></span><span class="badge-discount">-40%</span>
                 </div>
                 <a href="https://www.konga.com/product/jolly-multifunctional-blender-oe-2-in-1-mill-1-5l-7064563" class="card-img-container">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto,w_400,c_limit/media/catalog/product/B/M/251919_1791297137.jpg" alt="Jolly Multifunctional Blender – 2-in-1 Mill, 1.5l" loading="lazy" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto,w_400,c_limit/media/catalog/product/B/M/251919_1791297137.jpg" alt="Jolly Multifunctional Blender &#8211; 2-in-1 Mill, 1.5l" loading="lazy" />
                 </a>
-                <a href="https://www.konga.com/product/jolly-multifunctional-blender-oe-2-in-1-mill-1-5l-7064563" class="card-product-title">Jolly Multifunctional Blender – 2-in-1 Mill, 1.5l</a>
+                <a href="https://www.konga.com/product/jolly-multifunctional-blender-oe-2-in-1-mill-1-5l-7064563" class="card-product-title">Jolly Multifunctional Blender &#8211; 2-in-1 Mill, 1.5l</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦25,543</span></div>
-                  <div class="price-slashed-val">₦42,727</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;25,543</span></div>
+                  <div class="price-slashed-val">&#8358;42,727</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">MAMAHOME OFFICIAL STORE</span></div>
                 <a href="https://www.konga.com/product/jolly-multifunctional-blender-oe-2-in-1-mill-1-5l-7064563" class="btn-add-cart">View Product</a>
@@ -1675,12 +1700,12 @@
                   <span></span><span class="badge-discount">-65%</span>
                 </div>
                 <a href="https://www.konga.com/product/lg-xboom-stage-301-bluetooth-speaker-60w-oe-lgaud301stage-6950337" class="card-img-container">
-                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto,w_400,c_limit/media/catalog/product/O/L/229301_1794405595.jpg" alt="LG Xboom Stage 301 Bluetooth Speaker 60w – Lgaud301stage" loading="lazy" />
+                  <img src="https://www-konga-com-res.cloudinary.com/image/upload/f_auto,q_auto,w_400,c_limit/media/catalog/product/O/L/229301_1794405595.jpg" alt="LG Xboom Stage 301 Bluetooth Speaker 60w &#8211; Lgaud301stage" loading="lazy" />
                 </a>
-                <a href="https://www.konga.com/product/lg-xboom-stage-301-bluetooth-speaker-60w-oe-lgaud301stage-6950337" class="card-product-title">LG Xboom Stage 301 Bluetooth Speaker 60w – Lgaud301stage</a>
+                <a href="https://www.konga.com/product/lg-xboom-stage-301-bluetooth-speaker-60w-oe-lgaud301stage-6950337" class="card-product-title">LG Xboom Stage 301 Bluetooth Speaker 60w &#8211; Lgaud301stage</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦350,000</span></div>
-                  <div class="price-slashed-val">₦1,000,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;350,000</span></div>
+                  <div class="price-slashed-val">&#8358;1,000,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">LG Official Store</span></div>
                 <a href="https://www.konga.com/product/lg-xboom-stage-301-bluetooth-speaker-60w-oe-lgaud301stage-6950337" class="btn-add-cart">View Product</a>
@@ -1694,8 +1719,8 @@
                 </a>
                 <a href="https://www.konga.com/product/samsung-galaxy-a56-5g-128gb-rom-8gb-ram-6-7-5000mah-grey-6681583" class="card-product-title">Samsung Galaxy A56 5g - 128gb Rom - 8gb Ram - 6.7&quot; - 5000mah- Grey</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦555,000</span></div>
-                  <div class="price-slashed-val">₦1,105,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;555,000</span></div>
+                  <div class="price-slashed-val">&#8358;1,105,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/samsung-galaxy-a56-5g-128gb-rom-8gb-ram-6-7-5000mah-grey-6681583" class="btn-add-cart">View Product</a>
@@ -1766,7 +1791,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -2516,7 +2541,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -2959,7 +2984,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -2986,7 +3011,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -3094,7 +3119,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -3115,6 +3140,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -3160,8 +3210,8 @@
                 </a>
                 <a href="https://www.konga.com/product/christmas-hamper-3766808" class="card-product-title">Christmas Hamper</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦123,000</span></div>
-                  <div class="price-slashed-val">₦155,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;123,000</span></div>
+                  <div class="price-slashed-val">&#8358;155,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Tutzie Collections</span></div>
                 <a href="https://www.konga.com/product/christmas-hamper-3766808" class="btn-add-cart">View Product</a>
@@ -3175,7 +3225,7 @@
                 </a>
                 <a href="https://www.konga.com/product/aands-exotic-christmas-hampers-6290244" class="card-product-title">Exotic Christmas Hampers</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦47,900</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;47,900</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Manna maxi</span></div>
                 <a href="https://www.konga.com/product/aands-exotic-christmas-hampers-6290244" class="btn-add-cart">View Product</a>
@@ -3189,7 +3239,7 @@
                 </a>
                 <a href="https://www.konga.com/product/cap-rice-10kg-mamador-oil-tomato-curry-knorr-chicken-christmas-hamper-6475759" class="card-product-title">Cap Rice 10kg Mamador Oil Tomato Curry Knorr Chicken Christmas Hamper</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦62,000</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;62,000</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Amaka&#x27;s Kitchen Equipments</span></div>
                 <a href="https://www.konga.com/product/cap-rice-10kg-mamador-oil-tomato-curry-knorr-chicken-christmas-hamper-6475759" class="btn-add-cart">View Product</a>
@@ -3203,8 +3253,8 @@
                 </a>
                 <a href="https://www.konga.com/product/season-hamper-4128420" class="card-product-title">Season Hamper</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦130,000</span></div>
-                  <div class="price-slashed-val">₦183,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;130,000</span></div>
+                  <div class="price-slashed-val">&#8358;183,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Tutzie Collections</span></div>
                 <a href="https://www.konga.com/product/season-hamper-4128420" class="btn-add-cart">View Product</a>
@@ -3218,7 +3268,7 @@
                 </a>
                 <a href="https://www.konga.com/product/ultimate-mega-home-and-kitchen-provisions-hamper-combo-7082966" class="card-product-title">Ultimate Mega Home &amp; Kitchen Provisions Hamper Combo</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦100,000</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;100,000</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">His Will Store</span></div>
                 <a href="https://www.konga.com/product/ultimate-mega-home-and-kitchen-provisions-hamper-combo-7082966" class="btn-add-cart">View Product</a>
@@ -3289,7 +3339,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -4039,7 +4089,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -4482,7 +4532,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -4509,7 +4559,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -4617,7 +4667,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -4638,6 +4688,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -4665,8 +4740,8 @@
                 </a>
                 <a href="https://www.konga.com/product/samsung-samsung-galaxy-s26-ultra-12gb-512gb-black-plus-free-adapter-6970503" class="card-product-title">Samsung Galaxy S26 Ultra 12gb+512gb Black + Plus Free Adapter</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦1,875,000</span></div>
-                  <div class="price-slashed-val">₦3,285,705</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;1,875,000</span></div>
+                  <div class="price-slashed-val">&#8358;3,285,705</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/samsung-samsung-galaxy-s26-ultra-12gb-512gb-black-plus-free-adapter-6970503" class="btn-add-cart">View Product</a>
@@ -4680,8 +4755,8 @@
                 </a>
                 <a href="https://www.konga.com/product/oppo-oppo-reno13-f-5g-6-67-512gb-rom-12gb-ram-dual-sim-fingerprint-5800mah-graphite-grey-6744225" class="card-product-title">Oppo Reno13 F 5g - 6.67&quot; - 512gb Rom - 12gb Ram - Dual Sim - Fingerprint - 5800mah - Graphite grey</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦595,000</span></div>
-                  <div class="price-slashed-val">₦1,077,730</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;595,000</span></div>
+                  <div class="price-slashed-val">&#8358;1,077,730</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/oppo-oppo-reno13-f-5g-6-67-512gb-rom-12gb-ram-dual-sim-fingerprint-5800mah-graphite-grey-6744225" class="btn-add-cart">View Product</a>
@@ -4695,8 +4770,8 @@
                 </a>
                 <a href="https://www.konga.com/product/xiaomi-redmi-pad-2-4g-9-inches-8gb-ram-256gb-rom-9000mah-gray-7019170" class="card-product-title">Redmi Pad 2 (4G) - 9 inches - 8gb Ram - 256gb Rom - 9000mAh - Gray</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦377,000</span></div>
-                  <div class="price-slashed-val">₦625,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;377,000</span></div>
+                  <div class="price-slashed-val">&#8358;625,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/xiaomi-redmi-pad-2-4g-9-inches-8gb-ram-256gb-rom-9000mah-gray-7019170" class="btn-add-cart">View Product</a>
@@ -4710,8 +4785,8 @@
                 </a>
                 <a href="https://www.konga.com/product/infinix-infinix-hot-70-256gb-rom-6gb-ram-6000mah-orange-7053287" class="card-product-title">Infinix Hot 70 - 256gb Rom - 6gb Ram - 6000mah - Orange</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦303,300</span></div>
-                  <div class="price-slashed-val">₦431,145</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;303,300</span></div>
+                  <div class="price-slashed-val">&#8358;431,145</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/infinix-infinix-hot-70-256gb-rom-6gb-ram-6000mah-orange-7053287" class="btn-add-cart">View Product</a>
@@ -4725,8 +4800,8 @@
                 </a>
                 <a href="https://www.konga.com/product/asus-vivobook-14-intel-ultra-5-325-16gb-ram-512gb-ssd-14fhd-1920x1200-win-11-home-gold-6989492" class="card-product-title">ASUS Vivobook 14 Intel Ultra 5-325-16GB RAM-512GB SSD-14&#x27;FHD-(1920x1200)-WIN 11 Home-GOLD</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦1,082,590</span></div>
-                  <div class="price-slashed-val">₦2,356,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;1,082,590</span></div>
+                  <div class="price-slashed-val">&#8358;2,356,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/asus-vivobook-14-intel-ultra-5-325-16gb-ram-512gb-ssd-14fhd-1920x1200-win-11-home-gold-6989492" class="btn-add-cart">View Product</a>
@@ -4797,7 +4872,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -5547,7 +5622,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -5990,7 +6065,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -6017,7 +6092,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -6125,7 +6200,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -6146,6 +6221,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -6191,8 +6291,8 @@
                 </a>
                 <a href="https://www.konga.com/product/scanfrost-scanfrost-direct-cool-d-door-refrigerator-235ltrs-sfr250dm-a-7022980" class="card-product-title">Scanfrost Direct Cool, D. Door Refrigerator - 235ltrs Sfr250dm -a</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦394,000</span></div>
-                  <div class="price-slashed-val">₦854,980</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;394,000</span></div>
+                  <div class="price-slashed-val">&#8358;854,980</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/scanfrost-scanfrost-direct-cool-d-door-refrigerator-235ltrs-sfr250dm-a-7022980" class="btn-add-cart">View Product</a>
@@ -6206,8 +6306,8 @@
                 </a>
                 <a href="https://www.konga.com/product/samsung-samsung-65-mini-led-m70h-4k-samsung-vision-ai-smart-tv-2026-ua65m70hauxke-7022755" class="card-product-title">Samsung 65&quot; Mini Led M70h 4k Samsung Vision Ai Smart Tv (2026) Ua65m70hauxke</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦855,999</span></div>
-                  <div class="price-slashed-val">₦1,708,702</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;855,999</span></div>
+                  <div class="price-slashed-val">&#8358;1,708,702</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/samsung-samsung-65-mini-led-m70h-4k-samsung-vision-ai-smart-tv-2026-ua65m70hauxke-7022755" class="btn-add-cart">View Product</a>
@@ -6221,8 +6321,8 @@
                 </a>
                 <a href="https://www.konga.com/product/midea-midea-1hp-split-unit-air-conditioner-msaf-09crni-25-with-3m-kit-7012629" class="card-product-title">Midea 1hp Split Unit Air Conditioner Msaf-09crni-25 (with 3m Kit)</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦297,000</span></div>
-                  <div class="price-slashed-val">₦403,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;297,000</span></div>
+                  <div class="price-slashed-val">&#8358;403,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/midea-midea-1hp-split-unit-air-conditioner-msaf-09crni-25-with-3m-kit-7012629" class="btn-add-cart">View Product</a>
@@ -6236,8 +6336,8 @@
                 </a>
                 <a href="https://www.konga.com/product/admiral-admiral-8kgtwin-tub-semi-automatic-washing-machine-6864954" class="card-product-title">Admiral 8kg Twin Tub Semi-automatic Washing Machine</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦253,260</span></div>
-                  <div class="price-slashed-val">₦275,945</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;253,260</span></div>
+                  <div class="price-slashed-val">&#8358;275,945</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Admiral Official Store</span></div>
                 <a href="https://www.konga.com/product/admiral-admiral-8kgtwin-tub-semi-automatic-washing-machine-6864954" class="btn-add-cart">View Product</a>
@@ -6251,8 +6351,8 @@
                 </a>
                 <a href="https://www.konga.com/product/scanfrost-scanfrost-24-industrial-fan-sfif24d-7022977" class="card-product-title">Scanfrost 24&quot; Industrial Fan Sfif24d</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦134,000</span></div>
-                  <div class="price-slashed-val">₦165,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;134,000</span></div>
+                  <div class="price-slashed-val">&#8358;165,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Konga</span></div>
                 <a href="https://www.konga.com/product/scanfrost-scanfrost-24-industrial-fan-sfif24d-7022977" class="btn-add-cart">View Product</a>
@@ -6323,7 +6423,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -7073,7 +7173,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -7516,7 +7616,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -7543,7 +7643,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -7651,7 +7751,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -7672,6 +7772,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -7717,8 +7842,8 @@
                 </a>
                 <a href="https://www.konga.com/product/caprice-parboiled-rice-50kg-6818460" class="card-product-title">Caprice Parboiled Rice - 50kg</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦72,000</span></div>
-                  <div class="price-slashed-val">₦120,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;72,000</span></div>
+                  <div class="price-slashed-val">&#8358;120,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Smart Cart</span></div>
                 <a href="https://www.konga.com/product/caprice-parboiled-rice-50kg-6818460" class="btn-add-cart">View Product</a>
@@ -7732,8 +7857,8 @@
                 </a>
                 <a href="https://www.konga.com/product/ojaja-cola-33cl-x-24-6975230" class="card-product-title">Ojaja Cola 33cl X 24</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦10,000</span></div>
-                  <div class="price-slashed-val">₦32,010</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;10,000</span></div>
+                  <div class="price-slashed-val">&#8358;32,010</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Ojaja Drinks</span></div>
                 <a href="https://www.konga.com/product/ojaja-cola-33cl-x-24-6975230" class="btn-add-cart">View Product</a>
@@ -7747,7 +7872,7 @@
                 </a>
                 <a href="https://www.konga.com/product/nestle-quality-street-chocolate-box-220g-6914873" class="card-product-title">Nestle Quality Street Chocolate Box - 220g</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦38,500</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;38,500</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Shopezzy</span></div>
                 <a href="https://www.konga.com/product/nestle-quality-street-chocolate-box-220g-6914873" class="btn-add-cart">View Product</a>
@@ -7761,8 +7886,8 @@
                 </a>
                 <a href="https://www.konga.com/product/aands-groceries-bundle-pack-6-in-1-7024333" class="card-product-title">Groceries Bundle Pack 6-in-1</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦39,000</span></div>
-                  <div class="price-slashed-val">₦43,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;39,000</span></div>
+                  <div class="price-slashed-val">&#8358;43,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">iSmart collections</span></div>
                 <a href="https://www.konga.com/product/aands-groceries-bundle-pack-6-in-1-7024333" class="btn-add-cart">View Product</a>
@@ -7776,8 +7901,8 @@
                 </a>
                 <a href="https://www.konga.com/product/titus-sardine-125g-x-25pcs-7001271" class="card-product-title">Titus Sardine - 125g X 25pcs</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦98,300</span></div>
-                  <div class="price-slashed-val">₦112,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;98,300</span></div>
+                  <div class="price-slashed-val">&#8358;112,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">beestore25</span></div>
                 <a href="https://www.konga.com/product/titus-sardine-125g-x-25pcs-7001271" class="btn-add-cart">View Product</a>
@@ -7848,7 +7973,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -8598,7 +8723,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -9041,7 +9166,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -9068,7 +9193,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -9176,7 +9301,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -9197,6 +9322,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -9224,8 +9374,8 @@
                 </a>
                 <a href="https://www.konga.com/product/mens-navy-blue-african-traditional-agbada-kaftan-3-piece-outfit-with-matching-fila-cap-7082342" class="card-product-title">Men&#x27;s Navy Blue African Traditional Agbada Kaftan 3-piece Outfit With Matching Fila Cap</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦120,000</span></div>
-                  <div class="price-slashed-val">₦150,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;120,000</span></div>
+                  <div class="price-slashed-val">&#8358;150,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Glamnest</span></div>
                 <a href="https://www.konga.com/product/mens-navy-blue-african-traditional-agbada-kaftan-3-piece-outfit-with-matching-fila-cap-7082342" class="btn-add-cart">View Product</a>
@@ -9239,8 +9389,8 @@
                 </a>
                 <a href="https://www.konga.com/product/lace-central-lace-fabric-5-yards-lilac-4713879" class="card-product-title">Lace Fabric - 5 Yards - Lilac</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦39,990</span></div>
-                  <div class="price-slashed-val">₦90,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;39,990</span></div>
+                  <div class="price-slashed-val">&#8358;90,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">MSM ventures</span></div>
                 <a href="https://www.konga.com/product/lace-central-lace-fabric-5-yards-lilac-4713879" class="btn-add-cart">View Product</a>
@@ -9254,8 +9404,8 @@
                 </a>
                 <a href="https://www.konga.com/product/genuine-dubai-wool-kaftan-senator-fabric-material-navy-blue-4yards-6826441" class="card-product-title">Genuine Dubai Wool Kaftan Senator Fabric Material - Navy Blue 4yards</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦19,999</span></div>
-                  <div class="price-slashed-val">₦35,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;19,999</span></div>
+                  <div class="price-slashed-val">&#8358;35,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">affordabledeals</span></div>
                 <a href="https://www.konga.com/product/genuine-dubai-wool-kaftan-senator-fabric-material-navy-blue-4yards-6826441" class="btn-add-cart">View Product</a>
@@ -9269,8 +9419,8 @@
                 </a>
                 <a href="https://www.konga.com/product/zara-patent-leather-bow-slingback-heels-red-7022290" class="card-product-title">Patent Leather Bow Slingback Heels - Red</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦30,000</span></div>
-                  <div class="price-slashed-val">₦34,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;30,000</span></div>
+                  <div class="price-slashed-val">&#8358;34,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">FineFineThings Luxury Store</span></div>
                 <a href="https://www.konga.com/product/zara-patent-leather-bow-slingback-heels-red-7022290" class="btn-add-cart">View Product</a>
@@ -9284,8 +9434,8 @@
                 </a>
                 <a href="https://www.konga.com/product/oxford-shoes-brown-6934654" class="card-product-title">Oxford Shoes - Brown</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦199,999</span></div>
-                  <div class="price-slashed-val">₦399,998</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;199,999</span></div>
+                  <div class="price-slashed-val">&#8358;399,998</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Pabani</span></div>
                 <a href="https://www.konga.com/product/oxford-shoes-brown-6934654" class="btn-add-cart">View Product</a>
@@ -9356,7 +9506,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -10106,7 +10256,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -10549,7 +10699,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -10576,7 +10726,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -10684,7 +10834,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -10705,6 +10855,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -10732,7 +10907,7 @@
                 </a>
                 <a href="https://www.konga.com/product/nickelodeon-power-wheels-nickelodeon-blaze-monster-truck-ride-on-6998222" class="card-product-title">Power Wheels Nickelodeon Blaze Monster Truck Ride On</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦230,000</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;230,000</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Linsan investments ltd</span></div>
                 <a href="https://www.konga.com/product/nickelodeon-power-wheels-nickelodeon-blaze-monster-truck-ride-on-6998222" class="btn-add-cart">View Product</a>
@@ -10746,7 +10921,7 @@
                 </a>
                 <a href="https://www.konga.com/product/bmx-children-bicycle-with-helmet-size-16-6640405" class="card-product-title">Bmx Children Bicycle With Helmet - Size 16</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦110,000</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;110,000</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Brayanunique</span></div>
                 <a href="https://www.konga.com/product/bmx-children-bicycle-with-helmet-size-16-6640405" class="btn-add-cart">View Product</a>
@@ -10760,7 +10935,7 @@
                 </a>
                 <a href="https://www.konga.com/product/new-208-pcs-magnetic-building-blocks-mine-world-cube-set-for-kids-3-to-8-year-old-6929225" class="card-product-title">208 Pcs Magnetic Building Blocks Mine World Cube Set For Kids 3 To 8 Year Old</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦45,700</span></div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;45,700</span></div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Integrity Universal Products</span></div>
                 <a href="https://www.konga.com/product/new-208-pcs-magnetic-building-blocks-mine-world-cube-set-for-kids-3-to-8-year-old-6929225" class="btn-add-cart">View Product</a>
@@ -10774,8 +10949,8 @@
                 </a>
                 <a href="https://www.konga.com/product/cidea-cm8800-plus-android-smart-tablet-8gb-ram-1tb-rom-10000mah-6782183" class="card-product-title">Cidea Cm8800 Plus Android Smart Tablet - 8GB RAM - 1TB ROM - 10000mAh</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦140,000</span></div>
-                  <div class="price-slashed-val">₦200,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;140,000</span></div>
+                  <div class="price-slashed-val">&#8358;200,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Joytorias Delight Enterprises</span></div>
                 <a href="https://www.konga.com/product/cidea-cm8800-plus-android-smart-tablet-8gb-ram-1tb-rom-10000mah-6782183" class="btn-add-cart">View Product</a>
@@ -10789,8 +10964,8 @@
                 </a>
                 <a href="https://www.konga.com/product/sequin-party-dress-with-beaded-detail-7049878" class="card-product-title">Sequin Party Dress With Beaded Detail</a>
                 <div class="price-container">
-                  <div class="main-price-row"><span class="price-main-val">₦18,000</span></div>
-                  <div class="price-slashed-val">₦20,000</div>
+                  <div class="main-price-row"><span class="price-main-val">&#8358;18,000</span></div>
+                  <div class="price-slashed-val">&#8358;20,000</div>
                 </div>
                 <div class="merchant-line">Sold by: <span class="brand">Oyinkan Stores</span></div>
                 <a href="https://www.konga.com/product/sequin-party-dress-with-beaded-detail-7049878" class="btn-add-cart">View Product</a>
@@ -10861,7 +11036,7 @@
       }
 
 
-      /* ── Placeholder Styles ───────────────────────────────── */
+      /* \2500 \2500  Placeholder Styles \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500 \2500  */
       .img-placeholder {
         background-color: #f0f0f0;
         border: 2px dashed #cccccc;
@@ -11611,7 +11786,7 @@
       }
 
       .bundle-list li::before {
-        content: "•";
+        content: "\2022 ";
         color: #ed017f;
         position: absolute;
         left: 0;
@@ -12054,7 +12229,7 @@
         }
       }
 
-      /* ══════════ NAIJA SHOPPING FESTIVAL 2026 — THEME ADDITIONS ══════════ */
+      /* \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  NAIJA SHOPPING FESTIVAL 2026 \2014  THEME ADDITIONS \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550 \2550  */
       :root {
         --nsf-pink: #ed017f;
         --nsf-wine: #3b0a1f;
@@ -12081,7 +12256,7 @@
       .promo-ph { width: 100%; aspect-ratio: 2 / 1; }
       .rate-ph { width: 100%; aspect-ratio: 1400 / 250; }
 
-      /* Gift finder — bento grids */
+      /* Gift finder \2014  bento grids */
       .gift-finder__heading { font-size: 1rem; font-weight: 600; color: #222; margin-bottom: 2px; }
       .gift-finder__sub { font-size: 0.82rem; font-weight: 400; color: #666; margin-bottom: 14px; }
       .gift-finder__block + .gift-finder__block { margin-top: 28px; }
@@ -12189,7 +12364,7 @@
       }
       .nsf-faq summary::-webkit-details-marker { display: none; }
       .nsf-faq summary::after { content: "+"; color: var(--nsf-pink); font-weight: 600; }
-      .nsf-faq details[open] summary::after { content: "–"; }
+      .nsf-faq details[open] summary::after { content: "\2013 "; }
       .nsf-faq details p { font-size: 0.85rem; font-weight: 400; color: #555; margin-top: 8px; line-height: 1.6; }
 
       /* Shop the Festival: 6 tiles in one row */
@@ -12210,6 +12385,31 @@
         .section-content-body { padding: 20px 14px; }
       }
 
+
+      /* Konga renders this page inside an iframe as wide as its content column
+         (about 1024 / 1280 / 1536px), so desktop layouts must hold down to ~900px. */
+      @media (min-width: 769px) {
+        .nav-items { flex-wrap: wrap; justify-content: flex-end; gap: 6px 24px; }
+        .nav-items a { white-space: nowrap; }
+      }
+      @media (max-width: 1100px) {
+        .logo-link img { height: 56px !important; }
+      }
+      @media (max-width: 1200px) {
+        .product-grid-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; }
+        .category-bento-grid { grid-template-columns: repeat(6, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(6, 1fr); }
+      }
+      @media (max-width: 900px) {
+        .product-grid-5 { grid-template-columns: repeat(4, 1fr); }
+        .category-bento-grid { grid-template-columns: repeat(3, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .product-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .category-bento-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        .gf-bento--people { grid-template-columns: repeat(2, 1fr); }
+      }
     </style>
   </head>
   <body>
@@ -12241,10 +12441,10 @@
                 Whether you are looking for the perfect gift, upgrading your home appliances before the in-laws arrive, getting your owambe outfit ready for Detty December, or stocking up on food and drinks for the festive season, the Naija Shopping Festival has massive savings on top-quality, authentic products.
               </p>
 
-              <p class="seo-paragraph"><strong>🎄 Everything You Need for the Festive Season</strong></p>
+              <p class="seo-paragraph"><strong>&#127876; Everything You Need for the Festive Season</strong></p>
               <p class="seo-paragraph" style="line-height: 1.8;">
                 &bull; <strong>Christmas Hampers &amp; Festive Bundles</strong> &ndash; Ready-made hampers for family, friends, staff and clients, plus value bundles on food and drinks.<br>
-                &bull; <strong>Gifts for Everyone</strong> &ndash; Shop by recipient or budget, from stocking fillers under ₦10,000 to premium gifts.<br>
+                &bull; <strong>Gifts for Everyone</strong> &ndash; Shop by recipient or budget, from stocking fillers under &#8358;10,000 to premium gifts.<br>
                 &bull; <strong>Phones &amp; Gadgets</strong> &ndash; The latest smartphones, tablets, laptops, earbuds and smartwatches.<br>
                 &bull; <strong>Home &amp; Kitchen Appliances</strong> &ndash; Refrigerators, freezers, cookers, blenders, TVs, generators and inverters.<br>
                 &bull; <strong>Festive Fashion</strong> &ndash; Owambe-ready outfits, shoes, bags, watches and accessories.<br>
@@ -12252,7 +12452,7 @@
                 &bull; <strong>Kids &amp; Toys</strong> &ndash; Toys, games, bikes and Christmas clothes for the little ones.
               </p>
 
-              <p class="seo-paragraph"><strong>🎁 Why Shop the Naija Shopping Festival on Konga?</strong></p>
+              <p class="seo-paragraph"><strong>&#127873; Why Shop the Naija Shopping Festival on Konga?</strong></p>
               <p class="seo-paragraph" style="line-height: 1.8;">
                 &bull; <strong>Massive Price Slashes</strong> &ndash; Festival-only discounts and daily flash sales across every category.<br>
                 &bull; <strong>Free Delivery Deals</strong> &ndash; Free delivery on selected items, delivered nationwide to your doorstep.<br>
@@ -12262,7 +12462,7 @@
               </p>
 
               <div class="nsf-faq">
-                <p class="seo-paragraph"><strong>❓ Frequently Asked Questions</strong></p>
+                <p class="seo-paragraph"><strong>&#10067; Frequently Asked Questions</strong></p>
               <details>
                 <summary>When is the Naija Shopping Festival 2026?</summary>
                 <p>The Naija Shopping Festival 2026 kicks off on 7 December 2026 and runs through the Christmas season. New deals drop daily, so check back often.</p>
